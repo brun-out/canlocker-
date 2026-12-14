@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lemon_gold">#FFF8BD11</color>
+    <color name="lemon_electric">#FFFFE033</color>
+    <color name="mint_sage">#FF9EC2BE</color>
+    <color name="ink_black">#FF0B0C0E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

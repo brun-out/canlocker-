@@ -1,0 +1,6 @@
+{
+  "name": "Can Locker",
+  "description": "Privacy-focused Android app locker with PIN and biometric protection, UsageStatsManager monitoring, and a lemon-yellow can & black padlock identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

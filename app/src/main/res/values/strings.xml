@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Can Locker</string>
+
+    <!-- Top Bar & Brand -->
+    <string name="logo_content_description">Can Locker tilted lemon soda can logo</string>
+    <string name="settings_content_description">Open protected settings</string>
+    <string name="brand_tagline">SECURE SODA VAULT</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Lock your apps with Can Locker</string>
+    <string name="onboarding_welcome_subtitle">Create your master PIN and grant minimal system permissions to shield selected apps.</string>
+    <string name="onboarding_step_pin">Step 1 of 2 · Security PIN</string>
+    <string name="onboarding_step_permissions">Step 2 of 2 · Permissions</string>
+    <string name="onboarding_create_pin_title">Create your %1$d-digit PIN</string>
+    <string name="onboarding_confirm_pin_title">Confirm your %1$d-digit PIN</string>
+    <string name="onboarding_pin_mismatch">PINs did not match. Try again.</string>
+    <string name="onboarding_biometric_opt_in">Enable Fingerprint / Face unlock</string>
+    <string name="onboarding_biometric_unavailable">Biometrics not enrolled on this device</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_finish">Enter Can Locker</string>
+    <string name="onboarding_skip_for_now">Continue to Dashboard</string>
+
+    <!-- Permissions -->
+    <string name="perm_usage_title">Usage Access</string>
+    <string name="perm_usage_desc">Allows Can Locker to detect when a protected app opens via UsageStatsManager.</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Lets Can Locker show the PIN and biometric lock screen above locked apps.</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_required">Action Needed</string>
+    <string name="perm_grant_cta">Grant</string>
+    <string name="perm_banner_missing">Grant Usage Access and Overlay permissions to activate real-time locking.</string>
+
+    <!-- Dashboard -->
+    <string name="status_active">Protection Active</string>
+    <string name="status_paused">Protection Paused</string>
+    <string name="status_needs_permission">Setup Incomplete</string>
+    <string name="protected_count_fmt">%1$d protected</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="filter_system_apps">System Apps</string>
+    <string name="filter_locked_only">Locked Only</string>
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_subtitle">Try clearing your search or enabling the System Apps filter.</string>
+    <string name="badge_system">System</string>
+    <string name="badge_locked">Locked</string>
+    <string name="lock_switch_desc">Toggle lock for %1$s</string>
+
+    <!-- Passcode Gate & Overlay -->
+    <string name="settings_gate_title">Verify Identity</string>
+    <string name="settings_gate_subtitle">Enter your PIN or use biometrics to open Settings.</string>
+    <string name="overlay_locked_title">%1$s is Locked</string>
+    <string name="overlay_locked_subtitle">Enter your %1$d-digit Can Locker PIN to unlock</string>
+    <string name="overlay_wrong_pin">Incorrect PIN. Please try again.</string>
+    <string name="overlay_use_biometrics">Use Biometrics</string>
+    <string name="overlay_backspace">Delete digit</string>
+    <string name="overlay_cancel">Go Home</string>
+    <string name="biometric_prompt_title">Unlock Can Locker</string>
+    <string name="biometric_prompt_subtitle">Confirm your fingerprint or face to continue</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+
+    <!-- Settings Bottom Sheet -->
+    <string name="settings_title">Vault Settings</string>
+    <string name="settings_master_lock">Master App Lock</string>
+    <string name="settings_master_lock_desc">Monitor app launches and lock on screen-off</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_oled">OLED Black</string>
+    <string name="settings_pin_length">PIN Length</string>
+    <string name="pin_4_digits">4 Digits</string>
+    <string name="pin_6_digits">6 Digits</string>
+    <string name="settings_reset_pin">Reset PIN</string>
+    <string name="settings_reset_pin_desc">Choose a new %1$d-digit PIN</string>
+    <string name="settings_biometric">Biometric Unlock</string>
+    <string name="settings_biometric_desc">Fingerprint or Face via BiometricPrompt</string>
+    <string name="settings_permissions_shortcut">System Permissions</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="fgs_channel_name">Can Locker Guard</string>
+    <string name="fgs_channel_desc">Keeps foreground app detection active for locked apps</string>
+    <string name="fgs_notif_title">Can Locker is guarding %1$d apps</string>
+    <string name="fgs_notif_title_idle">Can Locker guard is ready</string>
+    <string name="fgs_notif_text">Apps automatically re-lock when your screen turns off.</string>
+</resources>
